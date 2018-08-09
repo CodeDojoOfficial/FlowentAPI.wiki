@@ -66,7 +66,9 @@ By default, the onError method is set to print the exception's localized message
 Parameters:
 
 &emsp;f - The Flowent object that called the method in the first place.
+
 &emsp;e - The exception that caused the error.
+
 &emsp;location - The location of the line that caused the issue
 
 See Also:
