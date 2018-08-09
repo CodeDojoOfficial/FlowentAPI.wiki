@@ -1,0 +1,1 @@
+Download the latest stable version of Flowent [here](https://github.com/CodeDojoOfficial/FlowentAPI/releases/latest).
