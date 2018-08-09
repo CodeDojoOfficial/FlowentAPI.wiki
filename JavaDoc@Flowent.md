@@ -479,6 +479,7 @@ Prints the given message and exits with the value given.
 Parameters:
 
 &emsp;status - The exit value to be given to the JVM on exit.
+
 &emsp;message - The message to be printed along side the exit value given.
 
 &nbsp;
