@@ -45,4 +45,4 @@ Hello World
 
 When you are developing using Flowent, it seems like you only have the option to print something, wait, or exit. But there is a hidden feature that is very worth it to get excited about. You have the ability to make your own failsafe methods! Go [[here|Custom-Methods]] to find out how to use them. Given how they do tend to use up your code's readability, we still intend on adding more macros in the future.
 
-On the other hand, if you want, you can contribute to Flowent by filing a bug report/issue, or requesting a feature [here](https://github.com/CodeDojoOfficial/FlowentAPI/issues). Thank you!
+On the other hand, if you want, you can contribute to Flowent by filing a bug report/issue, or requesting a feature [here](https://github.com/CodeDojoOfficial/FlowentAPI/issues/new/choose). Thank you!
