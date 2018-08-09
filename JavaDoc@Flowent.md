@@ -26,6 +26,8 @@
 - [[public Flowent print(byte b)|JavaDoc@Flowent#public-flowent-printbyte-b]]
 - [[public Flowent print(char[] c)|JavaDoc@Flowent#public-flowent-printchar-c-1]]
 - [[public Flowent print(byte[] b)|JavaDoc@Flowent#public-flowent-printbyte-b-1]]
+- [[public Flowent pause(long millis)|JavaDoc@Flowent#public-flowent-pauselong-millis]]
+- [[public Flowent pauseNanos(int nanos)|JavaDoc@Flowent#public-flowent-pausenanosint-nanos]]
 - [[public Flowent runMethod(FlowentFunction ff)|JavaDoc@Flowent#public-flowent-runmethodflowentfunction-ff]]
 - [[public void exit()|JavaDoc@Flowent#public-void-exit]]
 - [[public void exit(java.lang.String message)|JavaDoc@Flowent#public-void-exitjavalangstring-message]]
