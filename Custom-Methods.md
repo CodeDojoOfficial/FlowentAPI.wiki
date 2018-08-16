@@ -1,4 +1,4 @@
-> This is the page on how to create custom methods. For the Java Documentation, go to [[JavaDoc@FlowentFunction]]
+> This is the page on how to create custom methods. For the Java Documentation, go to [JavaDoc@FlowentFunction](https://codedojoofficial.github.io/FlowentAPI/docs/flowent/FlowentFunction.html)
 
 You may have heard about the fact that Flowent supports the creation of external methods and the ability to call them from within the method chain, but you didn't here about how to do that. Wether you're just scrolling around or you clicked on a link that took you here, you are about to learn how to make custom methods, compatible with the Flowent method chain.
 
