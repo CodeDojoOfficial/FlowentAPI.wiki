@@ -17,7 +17,7 @@ quit();
 ?>
 ```
 
-You can't run PHP, but you can run Java, now you can do things like that with Java! Go to the [latest download page](https://github.com/CodeDojoOfficial/FlowentAPI/releases/latest) and download `flow-1.0.0.jar`! Seeing as the JavaDoc explains every thing you need to know, all you need to know now is what to do first!
+You can't run PHP, but you can run Java, now you can do things like that with Java! Go to the [latest download page](https://github.com/CodeDojoOfficial/FlowentAPI/releases/latest) and download `flow-1.0.1.jar`! Seeing as the JavaDoc explains every thing you need to know, all you need to know now is what to do first!
 
 ```java
 package flowent.helloworld;
